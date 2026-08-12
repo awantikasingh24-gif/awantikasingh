@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Details</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="details-box">
+
+
+        <img src="pcu logo.png" alt="PCU Logo" class="logo">
+
+
+        <h2>Registration Successful</h2>
+
+
+        <p>
+            <strong>Name:</strong>
+            <span id="showName"></span>
+        </p>
+
+
+        <p>
+            <strong>Email:</strong>
+            <span id="showEmail"></span>
+        </p>
+
+
+        <p>
+            <strong>Phone:</strong>
+            <span id="showPhone"></span>
+        </p>
+
+
+        <p>
+            <strong>Password:</strong>
+            *****
+        </p>
+
+
+        <button class="back-btn" onclick="goBack()">
+            Back to Registration
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+document.getElementById("showName").innerHTML =
+localStorage.getItem("name");
+
+
+document.getElementById("showEmail").innerHTML =
+localStorage.getItem("email");
+
+
+document.getElementById("showPhone").innerHTML =
+localStorage.getItem("phone");
+
+
+
+function goBack(){
+
+    window.location.href="index.html";
+
+}
+
+</script>
+
+
+</body>
+
+</html>
